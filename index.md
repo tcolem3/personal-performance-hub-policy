@@ -35,7 +35,7 @@ Access to stored information is restricted through authentication and database p
 
 Third-party infrastructure providers may process information as necessary to support application functionality.
 
-Future functionality may include AI-assisted analysis through external services. Information will only be made available to such services where permitted by applicable provider agreements, privacy requirements, and user authorization.
+Any additional integrations involving stored information will be subject to applicable provider agreements, privacy requirements, and user authorization. This policy will be updated before such integrations are enabled.
 
 ## Data Retention and Deletion
 
